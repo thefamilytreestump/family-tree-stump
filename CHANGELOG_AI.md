@@ -5,3 +5,4 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 ## 2026-12-26
 
 - **Grok**: Created PROJECT_CONTEXT.md and CHANGELOG_AI.md in the repository root to establish shared collaboration rules and a change log between AI assistants. No other files modified.
+- **Grok** (with ChatGPT review + user approval): Updated css/style.css only — warm archival-paper background (#f4efe6), dark forest-green accents (#1e3a34 / #2f5a50), darker sepia (#76583d) for contrast, 17px body / 1.7 line-height, 15.5px sources, mobile mugshot stacking. No HTML, content, or image files changed. Deploy Preview requested before any production publish.

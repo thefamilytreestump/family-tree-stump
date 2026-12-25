@@ -1,21 +1,25 @@
 /* The Family Tree Stump — professional styles */
 :root {
-  --primary: #1a3a4a;
-  --accent: #2c6e6a;
-  --text: #2d2d2d;
-  --light: #f7f5f2;
-  --border: #e0ddd8;
+  --paper: #f4efe6;           /* warm archival paper */
+  --paper-dark: #ebe4d8;
+  --ink: #2c2824;             /* soft black-brown text */
+  --forest: #1e3a34;          /* dark forest green */
+  --forest-mid: #2f5a50;
+  --sepia: #76583d;           /* darkened for contrast */
+  --border: #d9d0c2;
+  --white: #fdfbf7;
 }
 * { box-sizing: border-box; }
 body {
   font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 17px;
   line-height: 1.7;
-  color: var(--text);
+  color: var(--ink);
   margin: 0;
-  background: var(--light);
+  background: var(--paper);
 }
 header {
-  background: var(--primary);
+  background: var(--forest);
   color: white;
   padding: 1.2rem 0;
 }
@@ -39,25 +43,42 @@ nav a:hover { color: white; }
 main {
   max-width: 800px;
   margin: 2.5rem auto;
-  padding: 0 1.5rem;
-  background: white;
+  padding: 2.5rem 2rem;
+  background: var(--white);
+  border: 1px solid var(--border);
   border-radius: 4px;
   box-shadow: 0 1px 3px rgba(0,0,0,0.06);
-  padding: 2.5rem 2rem;
 }
-h1, h2 { color: var(--primary); font-weight: normal; }
+h1, h2 { color: var(--forest); font-weight: normal; }
 h1 { font-size: 2rem; margin-top: 0; }
 .lead { font-size: 1.15rem; color: #444; }
-.story-meta { color: #666; font-style: italic; margin-bottom: 1.5rem; }
+.story-meta { color: var(--sepia); font-style: italic; margin-bottom: 1.5rem; }
+
+/* Mugshot presentation — supplements existing inline styles */
+main img {
+  max-width: 280px;
+  height: auto;
+  border: 1px solid var(--border);
+}
+@media (max-width: 600px) {
+  main img {
+    float: none !important;
+    display: block;
+    max-width: 100%;
+    margin: 0 0 1.2rem 0 !important;
+  }
+}
+
 sources {
   margin-top: 3rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
-  font-size: 0.9rem;
-  color: #555;
+  font-size: 15.5px;
+  color: var(--ink);
 }
-sources h2 { font-size: 1.1rem; }
+sources h2 { font-size: 1.1rem; color: var(--forest); }
 sources ul { padding-left: 1.2rem; }
+sources a { color: var(--forest-mid); text-decoration: underline; }
 footer {
   text-align: center;
   padding: 2rem;
@@ -66,14 +87,14 @@ footer {
 }
 .button {
   display: inline-block;
-  background: var(--accent);
+  background: var(--forest-mid);
   color: white;
   padding: 0.6rem 1.2rem;
   text-decoration: none;
   border-radius: 3px;
   margin-top: 1rem;
 }
-.button:hover { background: #245c59; }
+.button:hover { background: var(--forest); }
 ul.stories li { margin: 0.6rem 0; }
 @media (max-width: 600px) {
   header .container { flex-direction: column; gap: 0.8rem; }
