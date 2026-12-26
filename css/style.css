@@ -1,19 +1,19 @@
-/* The Family Tree Stump — professional styles */
+/* The Family Tree Stump — archival styles */
 :root {
-  --paper: #f4efe6;           /* warm archival paper */
+  --paper: #f4efe6;
   --paper-dark: #ebe4d8;
-  --ink: #2c2824;             /* soft black-brown text */
-  --forest: #1e3a34;          /* dark forest green */
+  --ink: #2c2824;
+  --forest: #1e3a34;
   --forest-mid: #2f5a50;
-  --sepia: #76583d;           /* darkened for contrast */
+  --sepia: #76583d;
   --border: #d9d0c2;
   --white: #fdfbf7;
 }
 * { box-sizing: border-box; }
 body {
   font-family: 'Georgia', 'Times New Roman', serif;
-  font-size: 17px;
-  line-height: 1.7;
+  font-size: 17.5px;
+  line-height: 1.72;
   color: var(--ink);
   margin: 0;
   background: var(--paper);
@@ -24,7 +24,7 @@ header {
   padding: 1.2rem 0;
 }
 header .container {
-  max-width: 900px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 0 1.5rem;
   display: flex;
@@ -41,39 +41,63 @@ nav a {
 }
 nav a:hover { color: white; }
 main {
-  max-width: 800px;
+  max-width: 860px;
   margin: 2.5rem auto;
-  padding: 2.5rem 2rem;
+  padding: 2.8rem 2.4rem;
   background: var(--white);
   border: 1px solid var(--border);
   border-radius: 4px;
   box-shadow: 0 1px 3px rgba(0,0,0,0.06);
 }
 h1, h2 { color: var(--forest); font-weight: normal; }
-h1 { font-size: 2rem; margin-top: 0; }
+h1 { font-size: 2.05rem; margin-top: 0; }
 .lead { font-size: 1.15rem; color: #444; }
-.story-meta { color: var(--sepia); font-style: italic; margin-bottom: 1.5rem; }
+.story-meta { color: var(--sepia); font-style: italic; margin-bottom: 1.6rem; }
 
-/* Mugshot presentation */
-main img {
-  max-width: 280px;
+/* Mugshot presentation — applies to all stories */
+.mugshot, main > img {
+  float: right;
+  width: min(36%, 260px);
+  height: auto;
+  margin: 0 0 1.4rem 1.8rem;
+  border: 1px solid var(--border);
+  background: white;
+}
+
+/* Clippings */
+.clippings {
+  clear: both;
+  margin-top: 2.8rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+.clippings figure {
+  margin: 0;
+}
+.clippings img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
   height: auto;
   border: 1px solid var(--border);
+  background: white;
 }
-@media (max-width: 600px) {
-  main img {
-    float: none !important;
-    display: block;
-    max-width: 100%;
-    margin: 0 0 1.2rem 0 !important;
-  }
+.clippings figcaption {
+  margin-top: 0.55rem;
+  color: var(--sepia);
+  font-size: 0.88rem;
+  line-height: 1.5;
 }
 
 /* Story navigation */
 .story-nav {
   display: flex;
   justify-content: space-between;
-  margin-top: 2.5rem;
+  margin-top: 2.8rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
 }
@@ -81,7 +105,7 @@ main img {
   color: var(--forest-mid);
   text-decoration: none;
   font-size: 0.95rem;
-  padding: 0.4rem 0.8rem;
+  padding: 0.45rem 0.9rem;
   border: 1px solid var(--border);
   border-radius: 3px;
   background: var(--paper);
@@ -89,15 +113,6 @@ main img {
 .story-nav a:hover {
   background: var(--forest-mid);
   color: white;
-}
-@media (max-width: 600px) {
-  .story-nav {
-    flex-direction: column;
-    gap: 0.8rem;
-  }
-  .story-nav a {
-    text-align: center;
-  }
 }
 
 .sources {
@@ -127,24 +142,24 @@ footer {
 }
 .button:hover { background: var(--forest); }
 ul.stories li { margin: 0.6rem 0; }
-@media (max-width: 600px) {
+
+@media (max-width: 640px) {
   header .container { flex-direction: column; gap: 0.8rem; }
   nav a { margin: 0 0.8rem; }
-}
-
-/* Archival story prototype — scoped to Catherine's page */
-.archive-story { max-width: 920px; display: flow-root; }
-.archive-story .archive-mugshot { float: right; width: min(38%, 280px); margin: 0 0 1.5rem 2rem; }
-.archive-story figure { margin: 0; }
-.archive-story figure img { display: block; width: 100%; max-width: 100%; height: auto; }
-.archive-story figcaption { margin-top: .6rem; color: var(--sepia); font-size: .88rem; line-height: 1.5; }
-.archive-story .archive-evidence { clear: both; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-.archive-story .archive-evidence h2 { text-align: center; font-size: 1.4rem; margin: 0 0 1.5rem; }
-.archive-story .clippings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; align-items: start; }
-.archive-story .clippings figure { min-width: 0; }
-.archive-story .family-photo { clear: both; max-width: 560px; margin: 2.5rem auto 0; }
-@media (max-width: 600px) {
-  .archive-story .archive-mugshot { float: none; width: min(100%, 280px); margin: 0 auto 1.5rem !important; }
-  .archive-story .clippings { grid-template-columns: 1fr; gap: 1.5rem; }
-  .archive-story .family-photo { margin: 2rem auto 0; }
+  .mugshot, main > img {
+    float: none;
+    display: block;
+    width: min(100%, 280px);
+    margin: 0 auto 1.4rem auto;
+  }
+  .clippings {
+    grid-template-columns: 1fr;
+  }
+  .story-nav {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .story-nav a {
+    text-align: center;
+  }
 }
