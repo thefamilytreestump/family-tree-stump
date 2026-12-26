@@ -6,6 +6,12 @@
   <title>Myra Kate Fairhead 1911–2002 | Mugshot Stories</title>
   <meta name="description" content="Biography of Myra Kate Fairhead, born Wimbledon 1911, later Auckland, who appeared in the 1932–33 New Zealand Police Gazette.">
   <link rel="stylesheet" href="/css/style.css">
+  <style>
+    .archive-story .clipping-open { display: block; color: var(--forest); text-decoration: none; }
+    .archive-story .clipping-open img { cursor: zoom-in; }
+    .archive-story .clipping-open span { display: inline-block; margin-top: .5rem; font-size: .85rem; text-decoration: underline; }
+    .archive-story .clipping-open:focus-visible { outline: 2px solid var(--forest); outline-offset: 4px; }
+  </style>
 </head>
 <body>
   <header>
@@ -20,12 +26,12 @@
       </nav>
     </div>
   </header>
-  <main>
+  <main class="archive-story">
     <p><a href="/mugshot-stories/">&larr; All stories</a></p>
     <h1>Myra Kate Fairhead</h1>
     <p class="story-meta">1911–2002 · New Zealand Police Gazette 1932–33</p>
 
-    <img src="/images/myra-kate-fairhead.jpg" alt="Myra Kate Fairhead" class="mugshot">
+    <figure class="archive-mugshot"><img src="/images/myra-kate-fairhead.jpg" alt="Myra Kate Fairhead"></figure>
 
     <p>Myra Kate Fairhead was born in 1911 near Wimbledon, England, the daughter of George Percival Fairhead and Augusta Alice Wiltshire. Her mother died when she was still small. Her father remarried and the family grew. Around the age of ten they emigrated to New Zealand. Siblings who came out included Nina Alice (known in the family as Auntie Cis) in Onehunga, Ethel, and Claudia in Manurewa. Family members later said Myra did not talk about her early years in England. What was it like for a little girl to lose her mother so young, then cross the world with a new stepmother?</p>
 
@@ -41,7 +47,8 @@
 
     <p>They settled eventually in Jonesboro, Arkansas. Myra earned bachelor’s and master’s degrees in English literature from Sam Houston State University and taught. She preferred to be called Taylor. Those who knew her in Arkansas remembered her British accent, her directness, and the way she would keep a conversation going for more than an hour. She and Gerry were both excellent cooks. Later she became librarian at First Baptist Church in Jonesboro. She formed a close circle of friends who became like family. She died on 20 December 2002 in Jonesboro, buried in Memorial Park Cemetery beside Gerry. No mention of her New Zealand children appears in US sources.</p>
 
-    <div class="clippings">
+    <section class="archive-evidence" aria-labelledby="myra-archive"><h2 id="myra-archive">From the Archives</h2>
+      <div class="clippings">
       <figure>
         <img src="/images/myra-portrait-1.jpg" alt="Portrait of Myra Kate Fairhead / Taylor">
         <figcaption>Myra Kate Fairhead / Taylor.</figcaption>
@@ -79,14 +86,15 @@
         <figcaption>Memorial Park Cemetery, Jonesboro, Arkansas. Myra Taylor and Gerry Taylor.</figcaption>
       </figure>
       <figure>
-        <img src="/images/myra-usa-obituary.png" alt="US obituary and remembrances for Myra Taylor">
+        <a href="/images/myra-usa-obituary.png" class="clipping-open" target="_blank" rel="noopener" aria-label="Open full-size US obituary and remembrances for Myra Taylor"><img src="/images/myra-usa-obituary.png" alt="US obituary and remembrances for Myra Taylor"><span>View full-size document</span></a>
         <figcaption>US obituaries and remembrances for Myra (Fairhead) Taylor, Jonesboro, 2002.</figcaption>
       </figure>
       <figure>
-        <img src="/images/myra-letters.png" alt="Letters from Myra Taylor to her granddaughter">
+        <a href="/images/myra-letters.png" class="clipping-open" target="_blank" rel="noopener" aria-label="Open full-size Letters from Myra Taylor to her granddaughter"><img src="/images/myra-letters.png" alt="Letters from Myra Taylor to her granddaughter"><span>View full-size document</span></a>
         <figcaption>Letters from Myra Taylor to her granddaughter Lee.</figcaption>
       </figure>
-    </div>
+      </div>
+    </section>
 
     <div class="sources">
       <h2>Sources</h2>
@@ -99,7 +107,7 @@
 
     <nav class="story-nav">
       <a href="/mugshot-stories/1933/lavinia-donovan.html" class="prev">&larr; Previous: Lavinia Donovan</a>
-      <a href="/mugshot-stories/1933/florence-katherine-george.html" class="next">Next: Florence Katherine George &rarr;</a>
+      <a href="/mugshot-stories/1933/florence-kathleen-george.html" class="next">Next: Florence Kathleen George &rarr;</a>
     </nav>
   </main>
   <footer>
