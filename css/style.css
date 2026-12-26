@@ -148,3 +148,14 @@ ul.stories li { margin: 0.6rem 0; }
   .archive-story .clippings { grid-template-columns: 1fr; gap: 1.5rem; }
   .archive-story .family-photo { margin: 2rem auto 0; }
 }
+
+/* Shared archival layout for migrated Mugshot Stories */
+.archive-story .archive-mugshot img { width:100%; max-width:100%; height:auto; }
+.archive-story .archive-inline { clear:both; max-width:560px; margin:2rem auto; }
+.archive-story .archive-inline img { width:100%; max-width:100%; height:auto; }
+.archive-story .clipping-open { display:block; color:var(--forest); text-decoration:none; }
+.archive-story .clipping-open img { cursor:zoom-in; }
+.archive-story .clipping-open span { display:inline-block; margin-top:.5rem; font-size:.85rem; text-decoration:underline; }
+.archive-story .clipping-open:focus-visible { outline:2px solid var(--forest); outline-offset:4px; }
+.archive-story .sources { clear:both; }
+@media (max-width:600px) { .archive-story .archive-inline { margin:1.5rem auto; } }
