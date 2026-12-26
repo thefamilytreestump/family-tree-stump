@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://family-tree-stump-7r8x.netlify.app/sitemap.xml
+Sitemap: https://www.familytreestump.co.nz/sitemap.xml

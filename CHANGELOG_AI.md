@@ -2,6 +2,10 @@
 
 Running record of changes made by AI assistants (Grok, ChatGPT, or others) on The Family Tree Stump website.
 
+## 2026-12-27
+
+- **ChatGPT**: Prepared search-discovery branch: corrected homepage social and structured-data URLs to the custom domain, added canonical links to key pages and the two archive prototypes, added About and Contact descriptions, and rebuilt robots/sitemap URLs using the custom domain. Sitemap includes 41 stories linked from the archive index plus six core pages. No historical narrative or image assets changed. Production not verified.
+
 ## 2026-12-26
 
 - **Grok**: Created PROJECT_CONTEXT.md and CHANGELOG_AI.md in the repository root to establish shared collaboration rules and a change log between AI assistants. No other files modified.
