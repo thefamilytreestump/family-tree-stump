@@ -54,7 +54,7 @@ h1 { font-size: 2rem; margin-top: 0; }
 .lead { font-size: 1.15rem; color: #444; }
 .story-meta { color: var(--sepia); font-style: italic; margin-bottom: 1.5rem; }
 
-/* Mugshot presentation — supplements existing inline styles */
+/* Mugshot presentation */
 main img {
   max-width: 280px;
   height: auto;
@@ -69,16 +69,47 @@ main img {
   }
 }
 
-sources {
+/* Story navigation */
+.story-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+.story-nav a {
+  color: var(--forest-mid);
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: var(--paper);
+}
+.story-nav a:hover {
+  background: var(--forest-mid);
+  color: white;
+}
+@media (max-width: 600px) {
+  .story-nav {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .story-nav a {
+    text-align: center;
+  }
+}
+
+.sources {
   margin-top: 3rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
   font-size: 15.5px;
   color: var(--ink);
 }
-sources h2 { font-size: 1.1rem; color: var(--forest); }
-sources ul { padding-left: 1.2rem; }
-sources a { color: var(--forest-mid); text-decoration: underline; }
+.sources h2 { font-size: 1.1rem; color: var(--forest); }
+.sources ul { padding-left: 1.2rem; }
+.sources a { color: var(--forest-mid); text-decoration: underline; }
 footer {
   text-align: center;
   padding: 2rem;
