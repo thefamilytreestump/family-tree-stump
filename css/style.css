@@ -132,7 +132,7 @@ ul.stories li { margin: 0.6rem 0; }
   nav a { margin: 0 0.8rem; }
 }
 
-/* Archival story prototype — scoped to Catherine's page */
+/* Shared archival story layout */
 .archive-story { max-width: 920px; display: flow-root; }
 .archive-story .archive-mugshot { float: right; width: min(38%, 280px); margin: 0 0 1.5rem 2rem; }
 .archive-story figure { margin: 0; }
