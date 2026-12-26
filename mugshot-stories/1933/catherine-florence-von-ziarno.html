@@ -38,11 +38,11 @@
       <h2 id="archive-heading">From the Archives</h2>
       <div class="clippings">
       <figure>
-        <img src="/images/catherine-unsavoury-evidence.png" alt="Newspaper clipping: Unsavory Evidence — Girl Sent to Borstal. Theft of Gold Chain. Stratford Evening Post, 12 March 1931">
+        <a href="/images/catherine-unsavoury-evidence.png" class="clipping-open" target="_blank" rel="noopener" aria-label="Open full-size Newspaper clipping: Unsavory Evidence — Girl Sent to Borstal. Theft of Gold Chain. Stratford Evening Post, 12 March 1931"><img src="/images/catherine-unsavoury-evidence.png" alt="Newspaper clipping: Unsavory Evidence — Girl Sent to Borstal. Theft of Gold Chain. Stratford Evening Post, 12 March 1931"><span>View full-size clipping</span></a>
         <figcaption>Unsavory Evidence — Girl Sent to Borstal. Theft of Gold Chain. Stratford Evening Post, 12 March 1931</figcaption>
       </figure>
       <figure>
-        <img src="/images/catherine-theft-by-domestic.png" alt="Newspaper clipping: Theft by Domestic. New Zealand Herald, 8 June 1933">
+        <a href="/images/catherine-theft-by-domestic.png" class="clipping-open" target="_blank" rel="noopener" aria-label="Open full-size Newspaper clipping: Theft by Domestic. New Zealand Herald, 8 June 1933"><img src="/images/catherine-theft-by-domestic.png" alt="Newspaper clipping: Theft by Domestic. New Zealand Herald, 8 June 1933"><span>View full-size clipping</span></a>
         <figcaption>Theft by Domestic. New Zealand Herald, 8 June 1933</figcaption>
       </figure>
       </div>
@@ -70,5 +70,11 @@
   <footer>
     <p>The Family Tree Stump · Auckland, New Zealand · <a href="mailto:thefamilytreestump@gmail.com">thefamilytreestump@gmail.com</a></p>
   </footer>
+  <style>
+    .archive-story .clipping-open { display: block; color: var(--forest); text-decoration: none; }
+    .archive-story .clipping-open img { cursor: zoom-in; }
+    .archive-story .clipping-open span { display: inline-block; margin-top: .5rem; font-size: .85rem; text-decoration: underline; }
+    .archive-story .clipping-open:focus-visible { outline: 2px solid var(--forest); outline-offset: 4px; }
+  </style>
 </body>
 </html>
