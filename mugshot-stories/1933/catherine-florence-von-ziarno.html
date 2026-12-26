@@ -20,27 +20,33 @@
       </nav>
     </div>
   </header>
-  <main>
+  <main class="archive-story">
     <p><a href="/mugshot-stories/">&larr; All stories</a></p>
     <h1>Catherine Florence Von Ziarno</h1>
     <p class="story-meta">(later Keutenius, then Walworth) · 1912–1995 · New Zealand Police Gazette 1933</p>
 
-    <img src="/images/catherine-von-ziarno.jpg" alt="Original Police Gazette mugshot of Catherine Florence Von Ziarno, P.G. 32/476" class="mugshot">
+    <figure class="archive-mugshot">
+      <img src="/images/catherine-von-ziarno.jpg" alt="Original Police Gazette mugshot of Catherine Florence Von Ziarno, P.G. 32/476">
+      <figcaption>New Zealand Police Gazette, 1933</figcaption>
+    </figure>
 
     <p>Catherine Florence was born on 13 November 1912 in the Mahurangi district, the daughter of Carl and Catherine Von Ziarno. In 1930 she gave birth to a son, Thomas James. He died the same day, only hours old. Contemporary records simply register the birth and the death. Two years later, in 1933, Catherine appeared in the New Zealand Police Gazette after a conviction for theft.</p>
 
     <p>She later married Stanley Eric Keutenius. The couple had children, including Velma Marion and Lillian Rose, both of whom died young. The marriage ended. Catherine went on to marry George Breward “Wally” Walworth. Together they lived in the Waikato and Bay of Plenty and raised a family of their own. Electoral rolls and family records place her in these districts for the rest of her life. She died on 27 April 1995 at Waikato Hospital.</p>
 
-    <div class="clippings">
+    <section class="archive-evidence" aria-labelledby="archive-heading">
+      <h2 id="archive-heading">From the Archives</h2>
+      <div class="clippings">
       <figure>
-        <img src="/images/catherine-unsavoury-evidence.png" alt="Newspaper clipping: Unsavory Evidence — Girl Sent to Borstal. Theft of Gold Chain. Stratford Evening Post, 12 March 1931">
+        <a href="/images/catherine-unsavoury-evidence.png" class="clipping-open" target="_blank" rel="noopener" aria-label="Open full-size Newspaper clipping: Unsavory Evidence — Girl Sent to Borstal. Theft of Gold Chain. Stratford Evening Post, 12 March 1931"><img src="/images/catherine-unsavoury-evidence.png" alt="Newspaper clipping: Unsavory Evidence — Girl Sent to Borstal. Theft of Gold Chain. Stratford Evening Post, 12 March 1931"><span>View full-size clipping</span></a>
         <figcaption>Unsavory Evidence — Girl Sent to Borstal. Theft of Gold Chain. Stratford Evening Post, 12 March 1931</figcaption>
       </figure>
       <figure>
-        <img src="/images/catherine-theft-by-domestic.png" alt="Newspaper clipping: Theft by Domestic. New Zealand Herald, 8 June 1933">
+        <a href="/images/catherine-theft-by-domestic.png" class="clipping-open" target="_blank" rel="noopener" aria-label="Open full-size Newspaper clipping: Theft by Domestic. New Zealand Herald, 8 June 1933"><img src="/images/catherine-theft-by-domestic.png" alt="Newspaper clipping: Theft by Domestic. New Zealand Herald, 8 June 1933"><span>View full-size clipping</span></a>
         <figcaption>Theft by Domestic. New Zealand Herald, 8 June 1933</figcaption>
       </figure>
-    </div>
+      </div>
+    </section>
 
     <figure class="family-photo">
       <img src="/images/catherine-walworth-family.jpg" alt="George and Catherine Walworth. Photograph originally shared by Steven Walworth on Ancestry, 10 September 2021.">
@@ -64,5 +70,11 @@
   <footer>
     <p>The Family Tree Stump · Auckland, New Zealand · <a href="mailto:thefamilytreestump@gmail.com">thefamilytreestump@gmail.com</a></p>
   </footer>
+  <style>
+    .archive-story .clipping-open { display: block; color: var(--forest); text-decoration: none; }
+    .archive-story .clipping-open img { cursor: zoom-in; }
+    .archive-story .clipping-open span { display: inline-block; margin-top: .5rem; font-size: .85rem; text-decoration: underline; }
+    .archive-story .clipping-open:focus-visible { outline: 2px solid var(--forest); outline-offset: 4px; }
+  </style>
 </body>
 </html>
