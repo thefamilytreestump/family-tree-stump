@@ -313,3 +313,28 @@ ul.stories li { margin: 0.6rem 0; }
 .pricing-item p { margin:.5rem 0; }
 @media(max-width:760px){.archive-index-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.home-archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.archive-collection{margin:1rem auto;padding:1.25rem 1rem;}}
 @media(max-width:380px){.archive-index-grid{grid-template-columns:1fr;}.archive-index-card{padding:.7rem;}}
+
+
+/* Keep keyboard navigation visible against paper and dark headers. */
+.skip-link {
+  position: fixed;
+  z-index: 1000;
+  top: .5rem;
+  left: .5rem;
+  padding: .7rem 1rem;
+  background: var(--white);
+  color: var(--forest);
+  transform: translateY(-150%);
+}
+.skip-link:focus { transform: none; }
+body :is(a, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--white);
+}
+header nav a:focus-visible, header h1 a:focus-visible { outline-color: white; box-shadow: none; }
+footer { color: #625b53; }
+@media (max-width: 640px) {
+  header nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 0 .5rem; }
+  header nav a { display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: 0 .45rem; }
+}

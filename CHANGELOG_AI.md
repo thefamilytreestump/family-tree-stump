@@ -54,3 +54,9 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 ## 2026-12-27 — Complete Gazette story navigation and retire old-site links
 - Added consistent Back and Next links to all 65 indexed Gazette story and photograph-only pages in the existing archive index order. Links continue across archive years and wrap at the ends; the All stories navigation remains available. Corrected the existing links that skipped stories.
 - Removed 63 hyperlinks to the former Google Sites website, retaining their original source descriptions as plain text and preserving all archival images, captions and research. The separate Google Forms questionnaire backup and internal legacy route redirects remain intact.
+
+
+## 2026-12-28 — Lavinia Donovan, canonical URLs and accessibility
+- Distinguished Nessie Carter’s newspaper report from Lavinia’s own court return. Added links to the January and March 1933 Police Gazette records. Retained both scans, the mugshot and family history.
+- Matched canonical metadata, sitemap and robots.txt to familytreestump.co.nz.
+- Added keyboard skip links, visible focus, larger mobile menu targets, specific image descriptions and accessible full-size link names. Deferred secondary images and enabled asynchronous decoding without changing the image files.
