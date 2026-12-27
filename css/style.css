@@ -140,12 +140,58 @@ ul.stories li { margin: 0.6rem 0; }
 .archive-story figcaption { margin-top: .6rem; color: var(--sepia); font-size: .88rem; line-height: 1.5; }
 .archive-story .archive-evidence { clear: both; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
 .archive-story .archive-evidence h2 { text-align: center; font-size: 1.4rem; margin: 0 0 1.5rem; }
-.archive-story .clippings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; align-items: start; }
-.archive-story .clippings figure { min-width: 0; }
+/* Independent columns eliminate blank row space when scans have different heights.
+   The original image and its caption remain together, in document reading order. */
+.archive-story .clippings {
+  column-count: 2;
+  column-gap: clamp(1rem, 3vw, 1.6rem);
+  column-fill: balance;
+}
+.archive-story .clippings > figure {
+  display: inline-block;
+  vertical-align: top;
+  width: 100%;
+  margin: 0 0 1.25rem;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.archive-story .clippings:has(> figure:only-child) {
+  column-count: 1;
+  max-width: 560px;
+  margin-inline: auto;
+}
+.archive-story .clippings figure img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto !important;
+  object-fit: contain;
+}
+.archive-story .clippings .clipping-open img,
+.archive-story .archive-inline .clipping-open img {
+  width: auto;
+  max-width: 100%;
+  max-height: min(68vh, 620px);
+  height: auto;
+  margin: 0 auto !important;
+  object-fit: contain;
+}
+.archive-story .clippings .clipping-open,
+.archive-story .archive-inline .clipping-open { text-align: center; }
+.archive-story .clippings figcaption {
+  margin-top: .4rem;
+  overflow-wrap: anywhere;
+}
+.archive-story .clippings .clipping-open span,
+.archive-story .archive-inline .clipping-open span { margin-top: .35rem; }
+@media (max-width: 650px) {
+  .archive-story .clippings { column-count: 1; }
+  .archive-story .clippings > figure { margin-bottom: 1.2rem; }
+  .archive-story .clippings figure img { margin: 0 auto !important; }
+}
 .archive-story .family-photo { clear: both; max-width: 560px; margin: 2.5rem auto 0; }
 @media (max-width: 600px) {
   .archive-story .archive-mugshot { float: none; width: min(100%, 280px); margin: 0 auto 1.5rem !important; }
-  .archive-story .clippings { grid-template-columns: 1fr; gap: 1.5rem; }
   .archive-story .family-photo { margin: 2rem auto 0; }
 }
 
