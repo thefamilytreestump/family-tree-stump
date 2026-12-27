@@ -1,0 +1,44 @@
+/* Client intake only; independent of archival story layout. */
+.questionnaire-page{max-width:910px}
+.questionnaire-page h1{line-height:1.25}
+.questionnaire-page a{color:var(--forest-mid);text-underline-offset:3px;overflow-wrap:anywhere}
+.questionnaire-page a.button{color:white}
+.questionnaire-page a.button.secondary{color:var(--forest-mid)}
+.questionnaire-page a.button.secondary:hover{color:white}
+.consult-steps{list-style:none;padding:0;margin:1.8rem 0 1.2rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;counter-reset:consult}
+.consult-steps li{background:var(--paper);padding:1.15rem;border:1px solid var(--border);border-top:3px solid var(--forest-mid);border-radius:3px;counter-increment:consult}
+.consult-steps strong{display:block;color:var(--forest);font-size:1.02rem;line-height:1.45}
+.consult-steps strong::before{content:counter(consult) ". "}
+.consult-steps span{display:block;font-size:.94rem;line-height:1.55;margin-top:.45rem}
+.intake-note{font-size:.95rem;color:var(--ink);padding:.75rem 1rem;background:var(--paper);border-left:3px solid var(--forest-mid)}
+#questionnaire{margin-top:2.2rem;padding-top:1.3rem;border-top:1px solid var(--border);scroll-margin-top:1rem}
+#questionnaire h2{margin:0 0 .5rem}
+.client-questionnaire{margin-top:1.4rem}
+.client-questionnaire fieldset{min-width:0}
+.questionnaire-section{padding:1rem 1.3rem 1.45rem;margin:0 0 1.6rem;border:1px solid var(--border);border-radius:4px;background:var(--white)}
+.questionnaire-section>legend{padding:0 .5rem;font-size:1.15rem;color:var(--forest);font-weight:bold;line-height:1.4;max-width:100%}
+.questionnaire-fields.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.questionnaire-field{margin:0 0 1.3rem;min-width:0}
+.questionnaire-field:last-child{margin-bottom:0}
+.questionnaire-fields.two .questionnaire-field{margin:0}
+.questionnaire-field label,.contact-preference legend{display:block;color:var(--forest);font-weight:bold;font-size:1rem;line-height:1.45;margin-bottom:.4rem}
+.required-mark,.optional-mark{color:var(--sepia);font-size:.82em;font-weight:normal}
+.questionnaire-help{font-size:.9rem;line-height:1.55;margin:.35rem 0 .6rem;color:#54463c}
+.client-questionnaire input[type=text],.client-questionnaire input[type=email],.client-questionnaire input[type=tel],.client-questionnaire textarea{display:block;width:100%;min-width:0;padding:.75rem;background:#fff;color:var(--ink);border:1px solid #9f9487;border-radius:3px;font:inherit;font-size:16px;line-height:1.5}
+.client-questionnaire textarea{min-height:95px;resize:vertical}
+.client-questionnaire input:focus,.client-questionnaire textarea:focus,.client-questionnaire button:focus-visible,.questionnaire-page a:focus-visible{outline:2px solid var(--forest-mid);outline-offset:3px}
+.contact-preference{border:0;padding:0;margin:1.3rem 0 0}
+.contact-preference legend{padding:0}
+.contact-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.contact-options label,.consent{display:flex;align-items:flex-start;gap:.6rem;cursor:pointer}
+.contact-options label{padding:.65rem .7rem;border:1px solid var(--border);border-radius:3px;background:var(--paper);line-height:1.5}
+.contact-options label:has(input:checked){border-color:var(--forest-mid);background:#e5ede7}
+.client-questionnaire input[type=radio],.client-questionnaire input[type=checkbox]{flex:0 0 auto;width:1.13rem;height:1.13rem;margin:.22rem 0 0;accent-color:var(--forest-mid)}
+.questionnaire-privacy{padding:1rem 1.25rem;background:var(--paper);border:1px solid var(--border);border-radius:4px;margin:1.5rem 0 1rem;font-size:.9rem;line-height:1.6}
+.questionnaire-privacy h3{color:var(--forest);margin:0 0 .5rem;font-size:1.05rem}
+.questionnaire-privacy p{margin:.5rem 0}
+.consent{font-size:.95rem;line-height:1.55;margin:1.2rem 0}
+.questionnaire-submit{font:inherit;cursor:pointer;border:1px solid var(--forest-mid);padding:.85rem 1.4rem;margin:0}
+.questionnaire-confirmation{max-width:760px}
+@media(max-width:680px){.questionnaire-page{padding:1.25rem;margin:1rem .6rem}.consult-steps,.questionnaire-fields.two{grid-template-columns:minmax(0,1fr)}.consult-steps li{padding:.8rem 1rem}.questionnaire-section{padding:1rem .85rem}.questionnaire-section>legend{font-size:1.05rem}.questionnaire-privacy{padding:.9rem}.questionnaire-submit{width:100%}}
+@media(max-width:340px){.contact-options{grid-template-columns:1fr}}

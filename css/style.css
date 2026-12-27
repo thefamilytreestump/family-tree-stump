@@ -289,3 +289,27 @@ ul.stories li { margin: 0.6rem 0; }
 .archive-story .clippings { display:block; margin-top:0; padding-top:0; border:0; }
 .archive-story .clippings:has(> figure:nth-child(2):last-child) { display:grid; }
 @media (max-width:640px) { .archive-story { padding:1.5rem 1rem; margin:1rem auto; } }
+
+/* Original archive year indexes and photo-only pages */
+.archive-collection { max-width: 1060px; }
+.archive-index-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.archive-index-card { display:flex; flex-direction:column; align-items:center; padding:.85rem; background:var(--paper); border:1px solid var(--border); color:var(--forest); text-decoration:none; text-align:center; min-width:0; }
+.archive-index-card img { width:100%; height:auto; object-fit:contain; background:var(--white); border:1px solid var(--border); margin-bottom:.6rem; }
+.archive-index-card span { font-size:1.04rem; line-height:1.35; }
+.archive-index-card small { color:var(--sepia); margin-top:.25rem; font-size:.8rem; }
+.archive-index-card:hover,.archive-index-card:focus-visible { border-color:var(--forest); background:var(--paper-dark); outline-offset:3px; }
+.archive-story .archive-profile-only { margin:1.4rem auto 2rem; max-width:560px; }
+.archive-profile-only figure { text-align:center; }
+.archive-profile-only img { width:100%; height:auto; }
+.home-archive-preview { margin:1.4rem 0 1rem; }
+.home-archive-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.55rem; }
+.home-archive-grid img { width:100%; height:auto; object-fit:contain; align-self:center; border:1px solid var(--border); }
+.home-archive-preview figcaption,.surname-examples figcaption { color:var(--sepia); font-size:.86rem; margin-top:.55rem; }
+.surname-examples { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-around; gap:1rem; margin:1.3rem 0; padding:.8rem; border:1px solid var(--border); background:var(--paper); }
+.surname-examples figure { margin:0; text-align:center; }
+.surname-examples img { max-width:100%; height:auto; }
+.pricing-item { padding:.8rem 0; border-top:1px solid var(--border); }
+.pricing-item h2 { margin:0; font-size:1.25rem; }
+.pricing-item p { margin:.5rem 0; }
+@media(max-width:760px){.archive-index-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.home-archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.archive-collection{margin:1rem auto;padding:1.25rem 1rem;}}
+@media(max-width:380px){.archive-index-grid{grid-template-columns:1fr;}.archive-index-card{padding:.7rem;}}
