@@ -25,3 +25,7 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 - Restored Mary Borich and Zoe Kathleen Crofts from the original site, retained sources and story text, and corrected Mary Borich’s fine/default terms to match the two restored articles. Preserved source labeling, adding cautious descriptive captions for unlabeled images and a link back to source story.
 - Standardized archive image placement, including Ruby Bowen's scattered clippings; reserved image space during lazy loading; ensured two tall clippings sit side by side and very wide Gazette extracts have full article width. The approved Myra Fairhead images and layout remain intact.
 - Validated all 466 visible image references and captions. Added a per-story recovery audit and recorded further old-site pages not currently indexed. Production not changed; review Netlify deploy preview #3.
+
+
+## 2026-12-27 — Approved archive rollout merged with concurrent site updates
+- Reconciled the approved archive branch with the latest main branch without overwriting homepage/contact/feedback work. Retained the approved archive column layout and corrected the Lavinia Donovan next-story link. User approved publishing the 41-story recovery.
