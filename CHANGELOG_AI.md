@@ -46,3 +46,7 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 - Netlify form detection enabled; corrected the custom confirmation route to its extensionless path and added a recognisable notification subject. Next deploy will register the form; email destination still requires configuration and a test submission.
 
 - Netlify Forms registered `client-questionnaire` with honeypot enabled. Two labelled preview submissions reached Netlify, including one after adding form-specific email notifications to thefamilytreestump@gmail.com. User confirmed receipt of the test email. The remaining website migration and client intake workflow are approved for production; original Google questionnaire retained as a backup. No changes to Google Sites, domain configuration or historical imagery.
+
+
+## 2026-12-27 — Caption readability cleanup
+- At the user's request, removed three redundant visible captions from Funny Last Names and 259 repeated generic or headline-only generated captions from 32 Mugshot Story pages. Matching descriptions remain on the original image alt text and full-size image link, preserving accessible identification. Kept informative captions, original mugshot labels, family-photo identifications, dating, sources, and archival attributions intact. All 500 story images and links remain unchanged.
