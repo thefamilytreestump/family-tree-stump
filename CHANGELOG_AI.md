@@ -50,3 +50,7 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 
 ## 2026-12-27 — Caption readability cleanup
 - At the user's request, removed three redundant visible captions from Funny Last Names and 259 repeated generic or headline-only generated captions from 32 Mugshot Story pages. Matching descriptions remain on the original image alt text and full-size image link, preserving accessible identification. Kept informative captions, original mugshot labels, family-photo identifications, dating, sources, and archival attributions intact. All 500 story images and links remain unchanged.
+
+## 2026-12-27 — Complete Gazette story navigation and retire old-site links
+- Added consistent Back and Next links to all 65 indexed Gazette story and photograph-only pages in the existing archive index order. Links continue across archive years and wrap at the ends; the All stories navigation remains available. Corrected the existing links that skipped stories.
+- Removed 63 hyperlinks to the former Google Sites website, retaining their original source descriptions as plain text and preserving all archival images, captions and research. The separate Google Forms questionnaire backup and internal legacy route redirects remain intact.
