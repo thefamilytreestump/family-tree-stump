@@ -1,14 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | The Family Tree Stump</title>
-  <meta name="description" content="Contact The Family Tree Stump in Auckland for New Zealand family history research and a free one-hour consultation. NZSL consultations available.">
-  <link rel="canonical" href="https://www.familytreestump.co.nz/contact.html">
-  <link rel="stylesheet" href="/css/style.css">
-</head>
-<body>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Questionnaire &amp; Free Consultation | The Family Tree Stump</title>
+<meta name="description" content="Tell us about your family history, then arrange your free one-hour consultation. NZSL consultations available."><link rel="canonical" href="https://www.familytreestump.co.nz/contact.html">
+<link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/questionnaire.css">
+</head><body>
   <header>
     <div class="container">
       <h1><a href="/">The Family Tree Stump</a></h1>
@@ -21,24 +17,61 @@
       </nav>
     </div>
   </header>
-  <main>
-    <h1>Contact</h1>
-    <p>Email: <a href="mailto:thefamilytreestump@gmail.com">thefamilytreestump@gmail.com</a></p>
-    <p>We are based in Auckland, New Zealand. Consults can be arranged in person, by video call, or by phone.</p>
-    <p>Please include a brief outline of what you already know and what you would like researched. This helps us prepare for the free one-hour consult.</p>
+<main class="questionnaire-page">
 
-    <div class="connect">
-      <h2>Prefer to tell us more first?</h2>
-      <p>If you have a specific family question or want to see what we can do for you, fill in the short form or follow updates on Facebook.</p>
-      <p>
-        <a class="button" href="https://www.facebook.com/share/1NmUfNSWkL/" target="_blank" rel="noopener">Facebook page</a>
-        <a class="button secondary" href="https://forms.gle/64Fpc51pXByyyjgR9" target="_blank" rel="noopener">Tell us what you need</a>
-      </p>
-    </div>
-    <p><a href="https://forms.gle/sLMEdDMRHskNn6MG9" target="_blank" rel="noopener">Original contact questionnaire</a> · <a href="/client-references.html">Client References</a></p>
-  </main>
+<h1>Start your family history journey</h1>
+<p class="lead">Tell us a little about your family and what you’d like to find out. We’ll review your answers before arranging your free one-hour consultation, so we can explain what research is possible, what it might involve and how much it could cost.</p>
+<ol class="consult-steps" aria-label="How it works">
+<li><strong>Complete the questionnaire</strong><span>Share what you know. You don’t need to have all the answers.</span></li>
+<li><strong>Free consultation</strong><span>We’ll discuss your goals, what’s realistic and the likely costs.</span></li>
+<li><strong>Decide together</strong><span>We’ll agree on a research plan and budget before any paid work begins.</span></li>
+</ol>
+<p class="intake-note">There’s no obligation to proceed. The consultation is free; any agreed research is $40 per hour. <a href="/pricing.html">See our pricing guide</a>.</p>
+<section id="questionnaire" aria-labelledby="questionnaire-title">
+<h2 id="questionnaire-title">Client questionnaire</h2>
+<p>Fill in as much as you can. The more details you give us, the less research time (and cost) may be needed. Only the fields marked “required” must be completed.</p>
+<form name="client-questionnaire" method="POST" action="/questionnaire-thanks.html" data-netlify="true" netlify-honeypot="bot-field" class="client-questionnaire">
+<input type="hidden" name="form-name" value="client-questionnaire">
+<div hidden><label>Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></div>
+<fieldset class="questionnaire-section"><legend>About you</legend>
+<div class="questionnaire-fields two">
+<div class="questionnaire-field"><label for="full-name">Your full name <span class="required-mark">(required)</span></label><input type="text" id="full-name" name="full-name" autocomplete="name" required maxlength="180"></div>
+<div class="questionnaire-field"><label for="email">Your email address <span class="required-mark">(required)</span></label><input type="email" id="email" name="email" autocomplete="email" required maxlength="254"></div>
+<div class="questionnaire-field"><label for="phone">Your phone number <span class="optional-mark">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="60"></div>
+</div>
+<fieldset class="contact-preference"><legend>Preferred way to contact you <span class="required-mark">(required)</span></legend>
+<div class="contact-options"><label><input type="radio" name="contact-preference" value="Email" required> Email</label><label><input type="radio" name="contact-preference" value="Phone" required> Phone</label><label><input type="radio" name="contact-preference" value="Video call" required> Video call</label><label><input type="radio" name="contact-preference" value="NZSL" required> NZSL</label></div>
+<p class="questionnaire-help">We’re both NZSL / English interpreters and welcome Deaf clients. If you prefer phone contact, please include a number above.</p>
+</fieldset></fieldset>
+<fieldset class="questionnaire-section"><legend>What would you like to find out?</legend>
+<div class="questionnaire-field"><label for="research-goal">What are you hoping to discover?</label><p class="questionnaire-help" id="research-goal-hint">A particular ancestor, a family tree, a difficult research question or something else. It’s okay if you’re not sure yet.</p><textarea id="research-goal" name="research-goal" rows="4" aria-describedby="research-goal-hint" maxlength="6000"></textarea></div>
+<div class="questionnaire-field"><label for="person-details">Who would you like us to research?</label><p class="questionnaire-help" id="person-details-hint">Full names, including nicknames, middle names and previous surnames; approximate dates of birth, marriage and death; places they lived (country, town, suburb or historical address, if known).</p><textarea id="person-details" name="person-details" rows="5" aria-describedby="person-details-hint" maxlength="6000"></textarea></div>
+</fieldset>
+<fieldset class="questionnaire-section"><legend>What you already know about the family</legend>
+<p class="questionnaire-help">Share only what you’re comfortable providing. Approximate dates and places are helpful; please avoid private details about living people and children.</p>
+<div class="questionnaire-field"><label for="parents">Parents</label><p class="questionnaire-help" id="parents-hint">Mother’s and father’s names and any relevant historical details.</p><textarea id="parents" name="parents" rows="4" aria-describedby="parents-hint" maxlength="6000"></textarea></div>
+<div class="questionnaire-field"><label for="grandparents">Grandparents</label><p class="questionnaire-help" id="grandparents-hint">Maternal and paternal grandparents: names, dates and places, if known.</p><textarea id="grandparents" name="grandparents" rows="4" aria-describedby="grandparents-hint" maxlength="6000"></textarea></div>
+<div class="questionnaire-field"><label for="other-family">Other family members</label><p class="questionnaire-help" id="other-family-hint">Siblings, children, spouses or partners, where relevant to the research. For living relatives, a relationship or general description is enough.</p><textarea id="other-family" name="other-family" rows="4" aria-describedby="other-family-hint" maxlength="6000"></textarea></div>
+</fieldset>
+<fieldset class="questionnaire-section"><legend>Life details and records</legend>
+<div class="questionnaire-field"><label for="education-occupation">Education and occupations</label><p class="questionnaire-help" id="education-occupation-hint">Schools, universities, jobs or occupations that might help us trace historical records.</p><textarea id="education-occupation" name="education-occupation" rows="3" aria-describedby="education-occupation-hint" maxlength="6000"></textarea></div>
+<div class="questionnaire-field"><label for="life-events">Significant events and family stories</label><p class="questionnaire-help" id="life-events-hint">Immigration, military service, accidents, moves, historical convictions, family stories, interests or other useful clues. You can discuss sensitive topics privately during the consultation.</p><textarea id="life-events" name="life-events" rows="4" aria-describedby="life-events-hint" maxlength="6000"></textarea></div>
+<div class="questionnaire-field"><label for="existing-records">What do you already have?</label><p class="questionnaire-help" id="existing-records-hint">Tell us about certificates, photos, old family trees, notes or documents you might be able to share later. Please don’t include identification numbers or documents here.</p><textarea id="existing-records" name="existing-records" rows="4" aria-describedby="existing-records-hint" maxlength="6000"></textarea></div>
+<div class="questionnaire-field"><label for="additional-information">Anything else we should know before your free consultation?</label><p class="questionnaire-help" id="additional-information-hint">Any accessibility needs, questions or other information you’d like us to know.</p><textarea id="additional-information" name="additional-information" rows="4" aria-describedby="additional-information-hint" maxlength="6000"></textarea></div>
+</fieldset>
+<div class="questionnaire-privacy"><h3>Your privacy</h3><p>Your answers will be submitted through Netlify’s form service and sent to The Family Tree Stump so we can review your enquiry and arrange your consultation. Your answers are not published on the site. Please don’t include passwords, identity documents, financial details, or private information about children or living relatives. We can discuss sensitive information privately instead.</p>
+<p>For questions about your information or to request access, correction or removal, email <a href="mailto:thefamilytreestump@gmail.com">thefamilytreestump@gmail.com</a>.</p></div>
+<label class="consent"><input type="checkbox" name="contact-consent" value="Yes" required><span>I agree that The Family Tree Stump may use these answers to review my enquiry and contact me about my free consultation. <span class="required-mark">(required)</span></span></label>
+<p><button class="button questionnaire-submit" type="submit">Send questionnaire</button></p>
+<p class="questionnaire-help">Submitting this form does not book a time or commit you to paid research. We’ll get in touch to arrange your consultation.</p>
+</form></section>
+<div class="connect"><h2>Need another way to get in touch?</h2>
+<p>We're based in Auckland, New Zealand. Consultations can be arranged in person, by video call, by phone or in NZSL.</p>
+<p>Email <a href="mailto:thefamilytreestump@gmail.com">thefamilytreestump@gmail.com</a> if the form isn’t suitable for you, or use our <a href="https://forms.gle/64Fpc51pXByyyjgR9" target="_blank" rel="noopener">original Google questionnaire</a> as an alternative.</p>
+<p><a href="https://www.facebook.com/share/1NmUfNSWkL/" target="_blank" rel="noopener">Facebook page</a> · <a href="/client-references.html">Client References</a></p></div>
+
+</main>
   <footer>
     <p>The Family Tree Stump · Auckland, New Zealand · <a href="mailto:thefamilytreestump@gmail.com">thefamilytreestump@gmail.com</a></p>
   </footer>
-</body>
-</html>
+</body></html>

@@ -36,3 +36,9 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 - Migrated all 23 original photo-only 1932 pages and the separate Myra Aitken Gazette record, yielding 65 indexed archive entries with 500 images on individual story and record pages. No invented biographies.
 - Recovered original homepage mosaic and logo, and the three surname examples. Added visual galleries for 1932/1933 using original story images, client references and full pricing, original source questionnaire link and legacy path redirects. Expanded sitemap and source-image audit. Existing content and contemporary site additions retained.
 - This second major migration is staged on a separate preview for user approval; first 41-story archive recovery already merged and verified live.
+
+
+## 2026-12-27 — Client questionnaire and free consultation workflow
+- User approved creating a website-native questionnaire based on the original Google Forms questions. Added an accessible, mobile-friendly grouped form to Contact; phone optional, name/email/preferred contact and enquiry consent required. Retained NZSL and original Google questionnaire fallback; added privacy notice and submission confirmation page.
+- Homepage, services and pricing now explain questionnaire first, free one-hour consultation second, agreed scope and price before any paid research. Existing rates, pricing ranges and archive material unchanged.
+- Configured HTML for Netlify Forms with a named static form, honeypot and success route. Email notifications require activation and recipient verification in Netlify; verify delivery to thefamilytreestump@gmail.com before publishing. Preview for review; no production form changed yet.
