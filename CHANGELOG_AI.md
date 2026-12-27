@@ -29,3 +29,10 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 
 ## 2026-12-27 — Approved archive rollout merged with concurrent site updates
 - Reconciled the approved archive branch with the latest main branch without overwriting homepage/contact/feedback work. Retained the approved archive column layout and corrected the Lavinia Donovan next-story link. User approved publishing the 41-story recovery.
+
+
+## 2026-12-27 — Remainder of Google Sites migration prepared
+- Recovered all nine previously unavailable scans and added them to seven existing stories; no artwork or scans edited.
+- Migrated all 23 original photo-only 1932 pages and the separate Myra Aitken Gazette record, yielding 65 indexed archive entries with 500 images on individual story and record pages. No invented biographies.
+- Recovered original homepage mosaic and logo, and the three surname examples. Added visual galleries for 1932/1933 using original story images, client references and full pricing, original source questionnaire link and legacy path redirects. Expanded sitemap and source-image audit. Existing content and contemporary site additions retained.
+- This second major migration is staged on a separate preview for user approval; first 41-story archive recovery already merged and verified live.
