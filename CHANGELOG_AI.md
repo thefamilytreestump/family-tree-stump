@@ -10,3 +10,22 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 
 - **Grok**: Created PROJECT_CONTEXT.md and CHANGELOG_AI.md in the repository root to establish shared collaboration rules and a change log between AI assistants. No other files modified.
 - **Grok** (with ChatGPT review + user approval): Updated css/style.css only — warm archival-paper background (#f4efe6), dark forest-green accents (#1e3a34 / #2f5a50), darker sepia (#76583d) for contrast, 17px body / 1.7 line-height, 15.5px sources, mobile mugshot stacking. No HTML, content, or image files changed. Deploy Preview requested before any production publish.
+
+- **ChatGPT**: Prepared `design/archive-story-rollout` for 37 of the remaining 39 indexed Mugshot Stories, applying the shared archival layout, responsive mugshot presentation where an original image exists, full-size links for existing evidence images, and canonical URLs/descriptions. Original narratives, images, captions, and sources were retained. Catherine and Myra prototypes remain intact. Mary Borich and Zoe Kathleen Crofts are placeholder-only files and were left unchanged; no historical content was invented. Preview and production verification pending.
+
+
+## 2026-12-27 — Archive image recovery (checkpoint)
+- Restored 135 original archival image files across 18 story pages on the preview branch, including the previously missing Mary Borich and Zoe Kathleen Crofts story text from the original site.
+- Used the original Google Sites story images, retained existing identical files, and placed archival evidence in the approved responsive column layout. No original image bytes edited. Retained source labels where available and linked each recovered story to the original.
+- Further indexed story restorations are being prepared; production unchanged.
+
+
+## 2026-12-27 — Completed 41 indexed story archive-image recovery on preview
+- Recovered and verified 384 original-site image file blobs, embedded or restored across the indexed story collection. The 41 preview stories now contain 466 images, including newspaper clippings, Police Gazette extracts, family photographs and headstones. Existing identical files retained; image bytes are unedited. Excluded 69 redundant/duplicate entries and logged nine unavailable source-image entries in ARCHIVE_IMAGE_AUDIT.md.
+- Restored Mary Borich and Zoe Kathleen Crofts from the original site, retained sources and story text, and corrected Mary Borich’s fine/default terms to match the two restored articles. Preserved source labeling, adding cautious descriptive captions for unlabeled images and a link back to source story.
+- Standardized archive image placement, including Ruby Bowen's scattered clippings; reserved image space during lazy loading; ensured two tall clippings sit side by side and very wide Gazette extracts have full article width. The approved Myra Fairhead images and layout remain intact.
+- Validated all 466 visible image references and captions. Added a per-story recovery audit and recorded further old-site pages not currently indexed. Production not changed; review Netlify deploy preview #3.
+
+
+## 2026-12-27 — Approved archive rollout merged with concurrent site updates
+- Reconciled the approved archive branch with the latest main branch without overwriting homepage/contact/feedback work. Retained the approved archive column layout and corrected the Lavinia Donovan next-story link. User approved publishing the 41-story recovery.
