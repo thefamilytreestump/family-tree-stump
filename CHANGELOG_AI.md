@@ -54,3 +54,8 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 ## 2026-12-27 — Complete Gazette story navigation and retire old-site links
 - Added consistent Back and Next links to all 65 indexed Gazette story and photograph-only pages in the existing archive index order. Links continue across archive years and wrap at the ends; the All stories navigation remains available. Corrected the existing links that skipped stories.
 - Removed 63 hyperlinks to the former Google Sites website, retaining their original source descriptions as plain text and preserving all archival images, captions and research. The separate Google Forms questionnaire backup and internal legacy route redirects remain intact.
+
+## 2026-12-28 — Myrene Edlin
+
+- Published the expanded 1933 Mugshot Story through Amy Edlin’s June 1956 notice. Corrected Myrene’s age and documented disputed dates and the December 1932 discharge on licence.
+- Kept the mugshot and all files unchanged. Placed relevant clippings alongside the text and in expandable groups, with the unrelated Gore clipping linked separately in the notes. Retained previous and next navigation.
