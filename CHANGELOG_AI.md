@@ -59,3 +59,7 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 
 - Published the expanded 1933 Mugshot Story through Amy Edlin’s June 1956 notice. Corrected Myrene’s age and documented disputed dates and the December 1932 discharge on licence.
 - Kept the mugshot and all files unchanged. Placed relevant clippings alongside the text and in expandable groups, with the unrelated Gore clipping linked separately in the notes. Retained previous and next navigation.
+
+## 2026-12-28 · Client references
+
+- Replaced the placeholder on the existing Client References page with A Few Kind Words, signed by Tasha and Echo, and the first anonymous testimonial in the client’s original wording.
