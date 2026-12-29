@@ -63,3 +63,10 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 ## 2026-12-28 · Client references
 
 - Replaced the placeholder on the existing Client References page with A Few Kind Words, signed by Tasha and Echo, and the first anonymous testimonial in the client’s original wording.
+
+
+## 2026-12-30 — Search and AI discovery
+
+- Align all canonical and search-discovery metadata with the live primary apex domain (www redirects to it). Add curated llms.txt, page-specific social metadata, organization/service structured data, and distinct Article versus photograph-only archive metadata with breadcrumbs.
+- Explain NZSL-accessible genealogy consultations on the services page and link from the homepage. Clarify the distinction between sourced biographies and photograph-only records at the archive index.
+- Preserve every story body, original image byte, caption, source and navigation link. Keep the questionnaire and confirmation flow unchanged. Regenerate sitemap from public pages at deploy time so future published archive entries are included; exclude empty and noindex files. No change to existing crawl permissions.

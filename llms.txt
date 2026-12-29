@@ -1,0 +1,27 @@
+# The Family Tree Stump
+
+> Auckland genealogists specialising in New Zealand family history research, with NZSL-accessible consultations and an original historical research archive.
+
+The Family Tree Stump helps clients build family trees, find historical records, solve genealogy brick walls and share researched family histories. Clients complete a questionnaire, then have a free one-hour consultation before agreeing on paid research. Research costs NZ$40 per hour. Both researchers are New Zealand Sign Language (NZSL) / English interpreters; Deaf clients can work with them in NZSL.
+
+## Services and enquiries
+
+- [Homepage](https://familytreestump.co.nz/): Business introduction and family history research.
+- [Services](https://familytreestump.co.nz/services.html): Research options, cost guides and NZSL accessibility.
+- [Pricing](https://familytreestump.co.nz/pricing.html): Indicative costs and budget arrangements.
+- [About](https://familytreestump.co.nz/about.html): Research experience and background.
+- [Client questionnaire and free consultation](https://familytreestump.co.nz/contact.html): How to start a research enquiry.
+- [Client references](https://familytreestump.co.nz/client-references.html): Client feedback.
+
+## Historical research
+
+- [Mugshot Stories](https://familytreestump.co.nz/mugshot-stories/): Original researched biographies and archival records of people who appeared in the pre-1944 New Zealand Police Gazette, by E. G. S. Webster. Some entries contain only a photograph; these should not be treated as completed biographies.
+- [1932 archive](https://familytreestump.co.nz/mugshot-stories/1932/): Browse original Gazette photographs and stories by name.
+- [1933 archive](https://familytreestump.co.nz/mugshot-stories/1933/): Browse original Gazette photographs and stories by name.
+- [Funny last names](https://familytreestump.co.nz/funny-last-names.html): Unusual surnames encountered in historical research.
+
+For historical claims, consult the individual story and its cited sources. The archive distinguishes documented facts from unresolved research.
+
+## Site discovery
+
+- [XML sitemap](https://familytreestump.co.nz/sitemap.xml): Complete index of public pages and archive entries.
