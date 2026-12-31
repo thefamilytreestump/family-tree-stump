@@ -70,3 +70,9 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 - Align all canonical and search-discovery metadata with the live primary apex domain (www redirects to it). Add curated llms.txt, page-specific social metadata, organization/service structured data, and distinct Article versus photograph-only archive metadata with breadcrumbs.
 - Explain NZSL-accessible genealogy consultations on the services page and link from the homepage. Clarify the distinction between sourced biographies and photograph-only records at the archive index.
 - Preserve every story body, original image byte, caption, source and navigation link. Keep the questionnaire and confirmation flow unchanged. Regenerate sitemap from public pages at deploy time so future published archive entries are included; exclude empty and noindex files. No change to existing crawl permissions.
+
+## 31 December 2026 · Lavinia Donovan and Edna May Burt
+
+- Corrected the account of Nessie Carter’s theft from Lavinia Donovan and separated it from Lavinia’s own Gazette entry. Added the Gazette references and corrected the clipping caption.
+- Matched Edna’s continuation against image 6 in the old site recovery archive. Moved the existing identical archive scan into the part 2 position and added a descriptive caption. Both statement files and every original image remain intact.
+- Checked the local image paths, sequence, mugshot references and navigation on both pages. Prepared for review.
