@@ -76,3 +76,9 @@ Running record of changes made by AI assistants (Grok, ChatGPT, or others) on Th
 - Corrected the account of Nessie Carter’s theft from Lavinia Donovan and separated it from Lavinia’s own Gazette entry. Added the Gazette references and corrected the clipping caption.
 - Matched Edna’s continuation against image 6 in the old site recovery archive. Moved the existing identical archive scan into the part 2 position and added a descriptive caption. Both statement files and every original image remain intact.
 - Checked the local image paths, sequence, mugshot references and navigation on both pages. Prepared for review.
+
+
+## 2027-01-02 — Cloudflare Pages migration preparation
+
+- Connected the existing GitHub repository to Cloudflare Pages, restricted to this repository, and successfully deployed main to the free Pages hostname. Prepared the Cloudflare-only build with a public-file allowlist, automatic sitemap generation and extensionless canonical URLs matching Pages routing. Historical stories and image bytes are not edited; Netlify build/source remains unchanged.
+- Cloudflare contact page uses the existing verified-accessible Google Forms questionnaire link as an interim intake method, with privacy and email fallback. The existing Netlify questionnaire is preserved in repository source. Added a Cloudflare 404 page and preserved legacy redirect paths. Domain activation and questionnaire notification delivery still require verification.
